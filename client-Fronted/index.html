@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Crop History Management</title>
+<link rel="stylesheet" href="./CSS/style.css">
+
+    <!-- GOOGLE FONTS -->
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+
+            CropManager
+
+        </div>
+
+        <ul class="menu">
+
+            <li class="active">Dashboard</li>
+
+            <li>Crops</li>
+
+            <li>Farmers</li>
+
+            <li>Reports</li>
+
+            <li>Analytics</li>
+
+            <li>Settings</li>
+
+        </ul>
+
+    </aside>
+
+    <!-- MAIN CONTENT -->
+
+    <main class="main-content">
+
+        <!-- TOP NAVBAR -->
+
+        <header class="topbar">
+
+            <div>
+                <h1>Crop Dashboard</h1>
+
+                <p>Manage all crop history records professionally.</p>
+            </div>
+
+            <button class="profile-btn">
+                Admin
+            </button>
+
+        </header>
+
+        <!-- DASHBOARD CARDS -->
+
+        <section class="cards">
+
+            <div class="card profit-card">
+
+    <h3>Total Profit</h3>
+
+    <p id="totalProfit">
+
+        ₹ 0
+
+    </p>
+
+    <span>
+
+        Overall business earnings
+
+    </span>
+
+</div>
+
+            <div class="card">
+
+                <h3>Total Crops</h3>
+
+                <p id="totalCrops">0</p>
+
+            </div>
+
+            <div class="card">
+            <h3>Total farmers</h3>
+                <p id="totalFarmers">0</p>
+
+                
+
+            </div>
+
+            <div class="card production-card">
+
+    <h3>Crop Production</h3>
+
+    <div id="totalProduction">
+
+    </div>
+
+</div>
+
+        </section>
+
+        <!-- MAIN GRID -->
+
+        <section class="dashboard-grid">
+            
+
+            <!-- FORM SECTION -->
+
+            <div class="form-container">
+
+                <div class="section-header">
+
+                    <h2>Add Crop</h2>
+
+                    <p>Enter crop details carefully.</p>
+
+                </div>
+
+                <form id="cropForm">
+
+                    <input type="text" id="cropName" placeholder="Crop Name" required>
+
+                    <input type="text" id="farmerName" placeholder="Farmer Name" required>
+
+                    <input type="text" id="season" placeholder="Season" required>
+
+                    <input type="number" id="landArea" placeholder="Land Area" required>
+
+                    <input type="number" id="production" placeholder="Production" required>
+
+                    <input type="text" id="fertilizerUsed" placeholder="Fertilizer Used">
+
+                    <input
+    type="number"
+    id="investment"
+    placeholder="Investment Cost"
+    required
+>
+
+<input
+    type="number"
+    id="revenue"
+    placeholder="Revenue / Selling Amount"
+    required
+>
+
+                    <button type="submit">
+
+                        Add Crop
+
+                    </button>
+
+                </form>
+
+            </div>
+
+            <!-- TABLE SECTION -->
+
+            <div class="table-container">
+
+              <div class="section-header">
+
+    <div class="table-header">
+
+        <div>
+
+            <h2>Crop Records</h2>
+
+            <p>All saved crop history data.</p>
+
+        </div>
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search crops..."
+        >
+
+    </div>
+
+</div>
+
+            <table>
+
+    <thead>
+
+        <tr>
+
+            <th>Crop</th>
+
+            <th>Farmer</th>
+
+            <th>Season</th>
+
+            <th>Area</th>
+
+            <th>Production</th>
+
+            <th>Investment</th>
+
+            <th>Selling Price</th>
+
+            <th>Fertilizer</th>
+
+            <th>Actions</th>
+
+        </tr>
+
+    </thead>
+
+    <tbody id="cropTableBody">
+
+    </tbody>
+
+</table>
+
+<div id="loadingSpinner">
+    Loading crops...
+</div>
+
+<div id="emptyState">
+    No crop records found.
+</div>
+                
+
+            </div>
+ </section>
+<!-- ANALYTICS CHART -->
+
+<section class="chart-section">
+
+    <div class="chart-container">
+
+        <div class="section-header">
+
+            <h2>Crop Production Analytics</h2>
+
+            <p>
+                Live production insights
+                by crop type.
+            </p>
+
+        </div>
+
+        <canvas id="productionChart"></canvas>
+
+    </div>
+
+</section>
+    </main>
+<div id="notification"></div>
+<link rel="stylesheet" href="./CSS/style.css">
+</body>
+
+</html>
